@@ -1,3 +1,30 @@
+"""
+------------------------------------------------------------
+ Script Name:        Hangman.py
+ Description:        This script runs a simple Hangman game. A random
+                     word is selected, and the player must guess the
+                     letters before running out of attempts. The game
+                     visually displays each stage of the hangman.
+
+ Author:             Razo Bazeyan
+ Created On:         23.11.2025
+ Last Modified:      08.12.2025
+
+ Version:            1.0
+ Python Version:     3.x
+
+ Usage:
+     python Hangman.py
+
+ Dependencies:
+     - random
+
+ Notes:
+     - The word list is predefined inside the script.
+     - User guesses one letter at a time.
+     - The player loses after 6 incorrect attempts.
+------------------------------------------------------------
+"""
 import random
 
 def get_random():    
